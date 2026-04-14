@@ -1,0 +1,6 @@
+.env
+.tokens/
+exports/
+__pycache__/
+node_modules/
+.session/

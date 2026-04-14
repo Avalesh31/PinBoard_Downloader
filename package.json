@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "download:board": "node board_downloader.js"
+  },
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
